@@ -1,4 +1,4 @@
-# Mohammad Hassan Abbasi
+# Mohammad H. Abbasi
 
 **Research Software Engineer & Data Scientist · Stanford Translational AI Lab (STAI)**
 *Biomedical Imaging · Neuroinformatics · Reproducible Research Software*
