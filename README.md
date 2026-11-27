@@ -1,6 +1,6 @@
 # Mohammad H. Abbasi
 
-**Research Software Engineer & Data Scientist · Stanford Translational AI Lab (STAI)**
+**Research Software Engineer & Senior Data Scientist · Stanford Translational AI Lab (STAI)**
 *Biomedical Imaging · Neuroinformatics · Reproducible Research Software*
 
 I develop and maintain open-source research software infrastructure for large-scale biomedical imaging and neuroscience research at Stanford University. My work focuses on standards-aware preprocessing pipelines, automated quality control, and reproducible deployment for NIH-funded studies in Alzheimer's disease (AD/ADRD), Parkinson's disease, and related neurodegenerative disorders.
