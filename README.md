@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/8da709f3-b513-49c1-ad6c-3e006021ab5e
+
 # Mohammad H. Abbasi
 
 **Research Software Engineer & Senior Data Scientist · Stanford Translational AI Lab (STAI)**
@@ -21,6 +25,10 @@ End-to-end structural MRI preprocessing framework:
 * Intensity normalization
 * Automated overlay-based QC reporting
 * Cluster-ready execution
+
+
+https://github.com/user-attachments/assets/5692d04d-3aa8-40b2-9ade-d5b9691e924f
+
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503175.svg)](https://doi.org/10.5281/zenodo.17503175)
 
