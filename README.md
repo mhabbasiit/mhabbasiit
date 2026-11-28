@@ -5,7 +5,7 @@
 
 I develop and maintain open-source research software infrastructure for large-scale biomedical imaging and neuroscience research at Stanford University. My work focuses on standards-aware preprocessing pipelines, automated quality control, and reproducible deployment for NIH-funded studies in Alzheimer's disease (AD/ADRD), Parkinson's disease, and related neurodegenerative disorders.
 
-I work as the engineering counterpart to research projects spanning neuroimaging, clinical video analysis, and large-scale biomedical data integration.
+I work as the engineering counterpart to research projects spanning neuroimaging and large-scale biomedical data integration.
 
 ---
 
@@ -20,7 +20,7 @@ End-to-end structural MRI preprocessing framework:
 * N4 bias-field correction
 * Intensity normalization
 * Automated overlay-based QC reporting
-* Containerized and cluster-ready execution
+* Cluster-ready execution
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503175.svg)](https://doi.org/10.5281/zenodo.17503175)
 
@@ -32,11 +32,10 @@ Lightweight, reproducible diffusion MRI preprocessing and QC framework:
 * Tensor fitting and diffusion feature extraction
 * Automated quality-control visualization
 * BIDS-compatible organization
-* Containerized execution
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503170.svg)](https://doi.org/10.5281/zenodo.17503170)
 
-### [fMRI Processing Pipeline](https://github.com/mhabbasiit/fMRI) — `v1.0.0`
+### [fMRI Processing Pipeline](https://github.com/mhabbasiit/fmri) — `v1.0.0`
 
 BIDS-compatible functional MRI preprocessing pipeline:
 
@@ -48,20 +47,22 @@ BIDS-compatible functional MRI preprocessing pipeline:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503176.svg)](https://doi.org/10.5281/zenodo.17503176)
 
+The same pipelines are mirrored in the lab organization: [github.com/stanfordtailab](https://github.com/stanfordtailab).
+
 ---
 
 ## ⚙️ Engineering Principles
 
-All pipelines follow established research software engineering practices:
+The pipelines follow these practices:
 
-* **Semantic versioning** with tagged stable releases
-* **Pinned dependencies** for reproducible execution
-* **Containerized deployment** using Docker and Singularity
+* **Tagged, versioned releases** (v1.0.0)
 * **Automated quality-control reports** with overlay visualizations
 * **BIDS-compatible** input/output organization
 * **Cluster-ready** Slurm execution workflows
 * **MIT License** for permissive academic reuse
 * **Zenodo DOI archiving** for citable releases
+
+In progress: pinned dependency files, container images, and automated tests.
 
 ---
 
@@ -69,9 +70,8 @@ All pipelines follow established research software engineering practices:
 
 * Reproducible neuroimaging preprocessing pipelines
 * Automated MRI quality control
-* Clinical video and motion-analysis infrastructure
+* Normative modeling of brain MRI across the lifespan
 * Standards-aware biomedical data engineering
-* Privacy-preserving clinical data processing
 
 ---
 
@@ -88,9 +88,9 @@ The pipelines and infrastructure developed here support ongoing AD/ADRD and Park
 ## 📚 Selected Contributions
 
 * Open-source MRI preprocessing and QC frameworks: sMRI, DTI, and fMRI
-* Scalable containerized neuroimaging workflows
+* Scalable neuroimaging workflows on HPC clusters
 * Standards-aligned biomedical data pipelines
-* Automated validation and reporting systems
+* Automated quality-control reporting
 * NeuroQA: brain MRI reasoning benchmark under review (https://neuroqa.stanford.edu)
 
 ---
@@ -99,5 +99,4 @@ The pipelines and infrastructure developed here support ongoing AD/ADRD and Park
 
 * 📧 [mabbasi@stanford.edu](mailto:mabbasi@stanford.edu)
 * 🌐 https://stanford.edu/~mabbasi/
-* 🔗 Google Scholar
-* 🔗 ORCID
+* 🔗 [ORCID](https://orcid.org/0009-0006-1810-4387)
