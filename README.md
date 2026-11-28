@@ -27,6 +27,8 @@ https://github.com/user-attachments/assets/f98b895e-5855-4b4b-a3bb-858e3ae197a0
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503175.svg)](https://doi.org/10.5281/zenodo.17503175)
 
+---
+
 ### [DTI Processing Pipeline](https://github.com/mhabbasiit/DTI) — `v1.0.0`
 
 Lightweight, reproducible diffusion MRI preprocessing and QC framework:
@@ -39,6 +41,8 @@ Lightweight, reproducible diffusion MRI preprocessing and QC framework:
 https://github.com/user-attachments/assets/1e9b53fd-9d3d-4adf-b091-2610aba8c0a4
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503170.svg)](https://doi.org/10.5281/zenodo.17503170)
+
+---
 
 ### [fMRI Processing Pipeline](https://github.com/mhabbasiit/fmri) — `v1.0.0`
 
