@@ -23,7 +23,7 @@ End-to-end structural MRI preprocessing framework:
 * Automated overlay-based QC reporting
 * Cluster-ready execution
 
-  <video src="[https://github.com/user-attachments/assets/5692d04d-3aa8-40b2-9ade-d5b9691e924f" width="480" controls></video>
+  <video src="https://github.com/user-attachments/assets/5692d04d-3aa8-40b2-9ade-d5b9691e924f" width="480" controls></video>
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503175.svg)](https://doi.org/10.5281/zenodo.17503175)
 
