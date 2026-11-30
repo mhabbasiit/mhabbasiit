@@ -66,6 +66,11 @@ The same pipelines are mirrored in the lab organization: [github.com/stanfordtai
 
 ### [NeuroQA](https://github.com/mhabbasiit/neuroqa) — `v1.1`
 
+
+### [Website](https://neuroqa.stanford.edu) — `v1.1`
+
+
+
 Visual question answering benchmark on 3D brain MRI:
 
 * 56,948 question–answer pairs over 12 neuroimaging datasets and 11 question categories
@@ -77,6 +82,8 @@ Visual question answering benchmark on 3D brain MRI:
 ---
 
 ### [EVA-Reason](https://github.com/mhabbasiit/eva-reason)
+
+https://github.com/user-attachments/assets/25ba5d68-2278-437b-81e7-57d989b58ee4
 
 Adaptive evidence acquisition for neuroimaging reasoning:
 
