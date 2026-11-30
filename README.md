@@ -62,6 +62,31 @@ The same pipelines are mirrored in the lab organization: [github.com/stanfordtai
 
 ---
 
+## 🤖 Brain MRI Question Answering
+
+### [NeuroQA](https://github.com/mhabbasiit/neuroqa) — `v1.1`
+
+Visual question answering benchmark on 3D brain MRI:
+
+* 56,948 question–answer pairs over 12 neuroimaging datasets and 11 question categories
+* Yes/No, multiple-choice and open-ended questions
+* Reference answers from FreeSurfer volumetry, clinical and demographic metadata, image headers and radiology reports
+* Ready-to-use questions for six public datasets; generators for the data-use-agreement datasets
+* Scoring code used for all reported results
+
+---
+
+### [EVA-Reason](https://github.com/mhabbasiit/eva-reason)
+
+Adaptive evidence acquisition for neuroimaging reasoning:
+
+* Vision-language model (Qwen2.5-VL-3B with LoRA) that answers brain MRI questions by calling measurement tools
+* Tools for regional volumes, left–right comparisons, ratios and normative z-scores
+* Full pipeline from raw MRI to training data, training and evaluation
+* Recomputation of the reported accuracies and paired tests from aggregate counts
+
+---
+
 ## ⚙️ Engineering Principles
 
 The pipelines follow these practices:
@@ -103,6 +128,7 @@ The pipelines and infrastructure developed here support ongoing AD/ADRD and Park
 * Standards-aligned biomedical data pipelines
 * Automated quality-control reporting
 * NeuroQA: brain MRI reasoning benchmark under review (https://neuroqa.stanford.edu)
+* EVA-Reason: tool-using vision-language model for brain MRI question answering
 
 ---
 
