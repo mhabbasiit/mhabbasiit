@@ -23,7 +23,7 @@ End-to-end structural MRI preprocessing framework:
 * Automated overlay-based QC reporting
 * Cluster-ready execution
 
-https://github.com/user-attachments/assets/f98b895e-5855-4b4b-a3bb-858e3ae197a0
+https://github.com/user-attachments/assets/a3bdbede-60ce-48dc-a8a7-bae53bd3f019
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503175.svg)](https://doi.org/10.5281/zenodo.17503175)
 
@@ -38,7 +38,7 @@ Lightweight, reproducible diffusion MRI preprocessing and QC framework:
 * Automated quality-control visualization
 * BIDS-compatible organization
 
-https://github.com/user-attachments/assets/1e9b53fd-9d3d-4adf-b091-2610aba8c0a4
+https://github.com/user-attachments/assets/ba1ad08d-713d-4405-b3bc-e73d8633d50b
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503170.svg)](https://doi.org/10.5281/zenodo.17503170)
 
@@ -54,7 +54,7 @@ BIDS-compatible functional MRI preprocessing pipeline:
 * BIDS-compatible workflow structure
 * Cluster-ready execution
 
-https://github.com/user-attachments/assets/48d53fa5-d176-434c-a9c9-4f16a55f0bc5
+https://github.com/user-attachments/assets/17044e5d-eb10-493c-95bf-a67950b0aaa3
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503176.svg)](https://doi.org/10.5281/zenodo.17503176)
 
